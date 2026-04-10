@@ -15,7 +15,6 @@ const connectDB = async () => {
     console.error(`MongoDB connection failed: ${error.message}`);
     console.log('Running in offline mode - using mock data');
     console.log('To fix: Set up MongoDB locally or use MongoDB Atlas');
-    // Don't exit - let the server run with mock data
     return null;
   }
 };

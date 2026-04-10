@@ -5,34 +5,34 @@ full-stack development skills. This project showcases both frontend and backend
 fundamentals with clean code structure, proper error handling, and user-friendly
 interface.
 
-## 📁 Repository
+## Repository
 
 This repository contains the complete source code for the feature:
 
 - `backend/` — Express API server and MongoDB integration
 - `frontend/` — React UI with API integration
 
-## 🎯 Features
+## Features
 
 ### Core Features
 
-- ✅ **Create Tasks** - Add new tasks with a simple form
-- ✅ **View Tasks** - Display all tasks in an organized list
-- ✅ **Mark Complete** - Toggle task completion status with a checkbox
-- ✅ **Edit Tasks** - Update task titles inline
-- ✅ **Delete Tasks** - Remove tasks with confirmation
-- ✅ **Filter Tasks** - View all, active, or completed tasks
-- ✅ **Real-time Statistics** - Track total, active, and completed task counts
+**Create Tasks** - Add new tasks with a simple form **View Tasks** - Display all
+tasks in an organized list
+
+- **Mark Complete** - Toggle task completion status with a checkbox
+- **Edit Tasks** - Update task titles inline
+- **Delete Tasks** - Remove tasks with confirmation
+- **Filter Tasks** - View all, active, or completed tasks
+- **Real-time Statistics** - Track total, active, and completed task counts
 
 ### Additional Features
 
-- 📱 **Fully Responsive Design** - Works seamlessly on desktop, tablet, and
-  mobile
-- 🎨 **Modern UI** - Clean, professional interface with gradient design
-- ⚡ **State Management** - Efficient React hooks for state handling
-- 🔄 **API Integration** - Clean REST API communication
-- ⚠️ **Error Handling** - User-friendly error messages and loading states
-- 💾 **Data Persistence** - Tasks persist with MongoDB database
+- **Fully Responsive Design** - Works seamlessly on desktop, tablet, and mobile
+- **Modern UI** - Clean, professional interface with gradient design
+- **State Management** - Efficient React hooks for state handling
+- **API Integration** - Clean REST API communication
+- **Error Handling** - User-friendly error messages and loading states
+- **Data Persistence** - Tasks persist with MongoDB database
 
 ## 🛠️ Tech Stack
 
@@ -54,7 +54,7 @@ This repository contains the complete source code for the feature:
 - **CORS** - Cross-origin resource sharing
 - **Dotenv** - Environment variable management
 
-## 📦 Project Structure
+## Project Structure
 
 ```
 fullstack/
@@ -138,7 +138,7 @@ npm start
 
 The backend server will run on `http://localhost:5000` connected to MongoDB.
 
-⚠️ **Important**: For detailed MongoDB setup instructions, see
+**Important**: For detailed MongoDB setup instructions, see
 [MERN_SETUP.md](./MERN_SETUP.md)
 
 ### Frontend Setup
@@ -163,7 +163,7 @@ npm start
 
 The frontend will automatically open in your browser at `http://localhost:3000`
 
-## 📋 API Documentation (MERN Stack)
+## API Documentation (MERN Stack)
 
 ### Base URL
 
@@ -389,7 +389,7 @@ API information endpoint
 }
 ```
 
-## 🎨 UI Components
+## UI Components
 
 ### TaskForm
 
@@ -430,7 +430,7 @@ The application is optimized for all screen sizes:
 
 All CSS media queries ensure seamless experience across devices.
 
-## 💾 Data Persistence (MongoDB)
+## Data Persistence (MongoDB)
 
 Tasks are stored in **MongoDB** database with the following Mongoose schema:
 
@@ -459,7 +459,7 @@ Mongoose provides built-in validation and type checking.
 
 See [MERN_SETUP.md](./MERN_SETUP.md) for MongoDB setup instructions.
 
-## ✅ Validation
+## Validation
 
 ### Frontend Validation
 
@@ -494,7 +494,7 @@ See [MERN_SETUP.md](./MERN_SETUP.md) for MongoDB setup instructions.
 - 500 responses for server errors
 - Clear error messages in UI
 
-## 📌 Code Quality
+## Code Quality
 
 ### Frontend
 
@@ -517,37 +517,37 @@ See [MERN_SETUP.md](./MERN_SETUP.md) for MongoDB setup instructions.
 - **API Design**: RESTful endpoints with consistent response structure
 - **Error Handling**: Comprehensive try-catch blocks and validation
 
-## 🎯 Key Decisions & Trade-offs (MERN Stack)
+## Key Decisions & Trade-offs (MERN Stack)
 
 ### Decisions Made
 
 1. **MongoDB + Mongoose**: Chosen for production-ready database layer
-   - ✅ Persistent, scalable NoSQL database
-   - ✅ Schema validation with Mongoose
-   - ✅ Suitable for concurrent operations
-   - ✅ Industry-standard for MERN stack
+   - Persistent, scalable NoSQL database
+   - Schema validation with Mongoose
+   - Suitable for concurrent operations
+   - Industry-standard for MERN stack
 
 2. **Single Controller File**: All routes organized in `taskController.js`
-   - ✅ Clear, centralized location for all handlers
-   - ✅ Easy to understand API logic
-   - ✅ Scalable for medium-sized projects
-   - ⚠️ May need sub-controllers for very large projects
+   - Clear, centralized location for all handlers
+   - Easy to understand API logic
+   - Scalable for medium-sized projects
+   - May need sub-controllers for very large projects
 
 3. **Separate Config/Models/Routes**: Clear separation of concerns
-   - ✅ Organized project structure
-   - ✅ Easy to maintain and test
-   - ✅ Professional architecture
-   - ✅ Follows MERN best practices
+   - Organized project structure
+   - Easy to maintain and test
+   - Professional architecture
+   - Follows MERN best practices
 
 4. **React Hooks over Redux**: Simpler state management for this scale
-   - ✅ No boilerplate code
-   - ✅ Easier to understand
-   - ⚠️ Prop drilling for deeply nested components
+   - No boilerplate code
+   - Easier to understand
+   - Prop drilling for deeply nested components
 
 5. **Inline Editing**: Edit tasks without modal
-   - ✅ Better UX for small forms
-   - ✅ Reduced complexity
-   - ⚠️ Limited space for long titles on mobile
+   - Better UX for small forms
+   - Reduced complexity
+   - Limited space for long titles on mobile
 
 ### Trade-offs
 
@@ -560,7 +560,7 @@ See [MERN_SETUP.md](./MERN_SETUP.md) for MongoDB setup instructions.
 | Styling            | CSS3               | CSS-in-JS/Tailwind | Familiar, no dependencies                 |
 | Testing            | Manual + Checklist | Jest/RTL           | Focus on core functionality               |
 
-## 🧪 Testing the Application
+## Testing the Application
 
 ### Manual Testing Checklist
 
@@ -598,7 +598,7 @@ curl -X PATCH http://localhost:5000/tasks/[ID] \
 curl -X DELETE http://localhost:5000/tasks/[ID]
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Backend Deployment
 
@@ -621,7 +621,7 @@ The frontend can be deployed to:
 - GitHub Pages
 - AWS S3 + CloudFront
 
-## 📝 Notes for Reviewers
+## Notes for Reviewers
 
 ### Code Philosophy
 
@@ -643,12 +643,12 @@ The frontend can be deployed to:
 - Keyboard navigation support
 - Color-coded feedback (not color-only)
 
-## 🤝 Contributing
+## Contributing
 
 This is a portfolio project. For improvements or issues, please create a pull
 request or issue.
 
-## 📄 License
+## License
 
 MIT License - feel free to use this project for learning and portfolio purposes.
 
@@ -656,4 +656,4 @@ MIT License - feel free to use this project for learning and portfolio purposes.
 
 **Created by:** Internship Candidate\
 **Date:** April 2024\
-**Status:** Complete ✅
+**Status:** Complete
