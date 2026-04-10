@@ -1,0 +1,17 @@
+/* App Component Styles */
+.app-container {
+  min-height: 100vh;
+}
+
+/* Main content area responsive */
+@media (max-width: 768px) {
+  .app-container {
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    border-radius: 4px;
+  }
+}
