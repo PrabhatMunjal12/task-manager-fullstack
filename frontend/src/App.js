@@ -31,9 +31,9 @@ function App() {
     }
   };
 
-  const addTask = async (title) => {
+  const addTask = async (title, priority = 'medium') => {
     try {
-      const res = await axios.post(`${API_URL}/api/tasks`, { title });
+      const res = await axios.post(`${API_URL}/api/tasks`, { title, priority });
       setTasks([...tasks, res.data.data]);
       setError(null);
     } catch (err) {
